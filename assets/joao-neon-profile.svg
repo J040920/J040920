@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07091a"/>
+      <stop offset=".55" stop-color="#0d1637"/>
+      <stop offset="1" stop-color="#090d24"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#82c9ff"/>
+      <stop offset="1" stop-color="#b69aff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#54dcff">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+  <circle cx="1010" cy="160" r="112" fill="none" stroke="#54dcff" opacity=".18"/>
+  <circle cx="1010" cy="160" r="70" fill="none" stroke="#9d7bff" opacity=".22">
+    <animateTransform attributeName="transform" type="rotate" from="0 1010 160" to="360 1010 160" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(1010 160)">
+    <circle r="44" fill="#ffe45e" filter="url(#glow)">
+      <animate attributeName="r" values="44;47;44" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M44 0 L88 -22 L88 22 Z" fill="#090d24"/>
+  </g>
+  <text x="70" y="145" fill="#91caff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700" letter-spacing="5">ADS DEVELOPER</text>
+  <text x="66" y="220" fill="url(#name)" font-family="Inter,Segoe UI,sans-serif" font-size="72" font-weight="800">João Pedro</text>
+  <text x="72" y="260" fill="#abb8cf" font-family="Inter,Segoe UI,sans-serif" font-size="18">HTML • CSS • JavaScript • Java • Python</text>
+</svg>
