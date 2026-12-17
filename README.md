@@ -1,17 +1,23 @@
-# João Pedro | ADS Developer
+<div align="center">
+  <img src="./assets/joao-neon-profile.svg" alt="João Pedro - ADS Developer" width="100%">
+</div>
+
+<br>
 
 <div align="center">
-
-Formado em **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia e desenvolvimento web.
-
-**Em busca da minha primeira oportunidade na área de tecnologia.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-J040920-58a6ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/J040920)
 [![Portfólio](https://img.shields.io/badge/Portfólio-GitHub_Pages-7b61ff?style=for-the-badge&logo=githubpages&logoColor=white)](https://j040920.github.io/J040920/)
 
 </div>
 
-## Tecnologias
+## 👋 Sobre mim
+
+Formado em **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia e desenvolvimento web.
+
+Atualmente, estou em busca da minha primeira oportunidade na área de tecnologia e construindo projetos para evoluir minhas habilidades em interfaces, programação e automação.
+
+## 🚀 Tecnologias
 
 <div align="center">
 
@@ -24,10 +30,28 @@ Formado em **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia
 
 </div>
 
-## Projetos
+## 🧩 Projetos em destaque
 
-| Projeto | Tecnologias |
-|---|---|
-| [Autopilot Finance](https://github.com/J040920/autopilot-finance) | JavaScript, CSS, HTML, Python |
-| [APEX Garage](https://github.com/J040920/APEX-GARAGE) | HTML, CSS, JavaScript |
-| [To-do List](https://github.com/J040920/to-do-list) | JavaScript, Python, HTML, CSS |
+| Projeto | Descrição | Tecnologias |
+|:--|:--|:--|
+| [**Autopilot Finance**](https://github.com/J040920/autopilot-finance) | Controle financeiro pessoal | JavaScript, CSS, HTML, Python |
+| [**APEX Garage**](https://github.com/J040920/APEX-GARAGE) | Interface web para garage | HTML, CSS, JavaScript |
+| [**To-do List**](https://github.com/J040920/to-do-list) | Lista de tarefas | JavaScript, Python, HTML, CSS |
+
+## 🎮 Pac-Man Arena
+
+<div align="center">
+  <img src="./assets/pacman-arena.svg" alt="Pac-Man Arena" width="100%">
+</div>
+
+## 📊 Repositórios
+
+Atualmente possuo **4 repositórios públicos**, com foco em desenvolvimento web, interfaces e projetos práticos.
+
+<div align="center">
+
+[![Ver repositórios](https://img.shields.io/badge/Ver_meus_repositórios-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/J040920?tab=repositories)
+
+**Obrigado pela visita!**
+
+</div>
