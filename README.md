@@ -38,10 +38,20 @@ Atualmente estou em busca da minha primeira oportunidade na área de tecnologia 
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![SVG](https://img.shields.io/badge/SVG-FFB13B?style=for-the-badge&logo=svg&logoColor=white)](https://developer.mozilla.org/docs/Web/SVG)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/powershell/)
 
 </div>
+
+## Arquivos do portfólio
+
+```text
+index.html              Estrutura e conteúdo da página
+assets/portfolio.css    Estilos, layout, responsividade e animações CSS
+assets/portfolio.js     Interações, partículas e animações JavaScript
+assets/*.svg            Elementos gráficos vetoriais animados
+```
 
 ## Uso de linguagens
 
