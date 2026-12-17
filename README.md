@@ -48,8 +48,8 @@ Atualmente estou em busca da minha primeira oportunidade na área de tecnologia 
 
 ```text
 index.html              Estrutura e conteúdo da página
-assets/portfolio.css    Estilos, layout, responsividade e animações CSS
-assets/portfolio.js     Interações, partículas e animações JavaScript
+css/portfolio.css       Estilos, layout, responsividade e animações CSS
+js/portfolio.js         Interações, partículas e animações JavaScript
 assets/*.svg            Elementos gráficos vetoriais animados
 ```
 
