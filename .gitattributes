@@ -1,4 +1,3 @@
-*.html linguist-detectable=true
-*.css linguist-detectable=true
-*.js linguist-detectable=true
-*.svg linguist-detectable=true
+css/* linguist-vendored=false linguist-detectable=true linguist-language=CSS
+js/* linguist-vendored=false linguist-detectable=true linguist-language=JavaScript
+assets/*.svg linguist-detectable=true linguist-language=SVG
