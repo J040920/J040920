@@ -46,11 +46,12 @@ Atualmente estou em busca da minha primeira oportunidade na área de tecnologia 
 ## Uso de linguagens
 
 ```text
-JavaScript  ████████████████████ 36.5%
-CSS         █████████████████    30.6%
-HTML        █████████████        24.1%
-Python      ███                   6.6%
-Outros      █                     2.2%
+JavaScript (.js)  ████████████████████ 36.5%
+CSS (.css)        █████████████████    30.5%
+HTML (.html)      █████████████        24.1%
+Python (.py)      ███                   6.6%
+PowerShell (.ps1) █                     2.0%
+Batch (.bat)      ▌                     0.3%
 ```
 
 ## Projetos
