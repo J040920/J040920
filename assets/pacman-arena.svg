@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07091a"/><stop offset="1" stop-color="#11183a"/>
+    </linearGradient>
+    <filter id="yellow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="260" rx="20" fill="url(#bg2)" stroke="#355ad6" stroke-width="2"/>
+  <g fill="#54dcff" opacity=".72">
+    <circle cx="220" cy="130" r="5"/><circle cx="270" cy="130" r="5"/><circle cx="320" cy="130" r="5"/>
+    <circle cx="370" cy="130" r="5"/><circle cx="420" cy="130" r="5"/><circle cx="470" cy="130" r="5"/>
+    <circle cx="520" cy="130" r="5"/><circle cx="570" cy="130" r="5"/><circle cx="620" cy="130" r="5"/>
+    <circle cx="670" cy="130" r="5"/><circle cx="720" cy="130" r="5"/><circle cx="770" cy="130" r="5"/>
+  </g>
+  <g transform="translate(120 130)">
+    <circle r="38" fill="#ffe45e" filter="url(#yellow">
+      <animateTransform attributeName="transform" type="translate" values="-40 0;700 0;-40 0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <animateTransform attributeName="transform" type="translate" values="120 130;820 130;120 130" dur="8s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <g fill="#ff70ad"><animateTransform attributeName="transform" type="translate" values="0 0;-18 25;0 0" dur="4s" repeatCount="indefinite"/><rect x="900" y="90" width="50" height="55" rx="25"/><circle cx="918" cy="102" r="7" fill="#fff"/><circle cx="934" cy="102" r="7" fill="#fff"/></g>
+    <g fill="#43d9ff"><animateTransform attributeName="transform" type="translate" values="0 0;20 -20;0 0" dur="5s" repeatCount="indefinite"/><rect x="1010" y="150" width="50" height="55" rx="25"/><circle cx="1028" cy="162" r="7" fill="#fff"/><circle cx="1044" cy="162" r="7" fill="#fff"/></g>
+  </g>
+</svg>
